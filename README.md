@@ -41,6 +41,7 @@ OFD 是中国的电子文件版式标准（[GB/T 33190-2016](https://openstd.sam
 - [easyofd-rust](https://github.com/easy-4-rust/easyofd-rust) - 支持生成、签章及 PDF、Markdown 导出；PDF 转 OFD 存在空页、字体与版面兼容性限制。
 - [easy_print](https://github.com/qzue/easy_print) - 发票打印工具，支持 OFD 转 PDF、矢量渲染与印章烘焙。
 - [fapiao-print](https://github.com/erma0/fapiao-print) - 发票 OFD 预览与打印工具，支持 PDF、SVG 导出。
+- [ibis-office](https://github.com/ibisjp/ibis-office) - Rust 办公套件，包含 OFD 解析模块，采用 AGPL-3.0 或商业许可证。
 - [jian-yue](https://github.com/lapin2024/jian-yue) - 支持预览、可视化编辑与文本提取，部分支持 PDF 转 OFD、签章与文档修改。
 - [linuxdeepin-rofd](https://github.com/linuxdeepin/rofd) - 支持 OFD 解析、渲染与图片导出，采用 LGPL-2.1 许可证。
 - [ofdbox-rust](https://github.com/ofdbox/ofdbox) - OFD 工具箱，支持 OFD 与 PDF、PNG 转换及 GM/T 0099 签章验签。
@@ -54,12 +55,15 @@ OFD 是中国的电子文件版式标准（[GB/T 33190-2016](https://openstd.sam
 - [rofd](https://github.com/office-rs/rofd) - 支持 OFD 渲染与文档修改，部分支持图片导出。
 - [rs_ofd](https://github.com/geniusnut/rs_ofd) - 支持 OFD 解析与图片导出。
 - [sOFD](https://github.com/emfox/sOFD) - 原名 SteleOFD，支持 OFD 阅读、渲染、PDF、PNG、SVG 导出及签章验签；基准所测版本的 PDF 输出不含可提取文本。
+- [vofdreader](https://github.com/btstream/vofdreader) - 基于 Rust 与 GPUI 的 OFD 阅读器，支持全文检索、文本选择与图片导出；显示签章外观但不验签，采用 GPL-3.0-or-later 许可证。
 
 ## Python
 
 - [easyofd](https://pypi.org/project/easyofd/) - 发票 OFD 渲染与预览库，支持 PDF 与 OFD 互转；基准所测版本可导出含文本的 PDF，部分文件存在兼容性问题。
 - [fapiao-ofd2pdf](https://github.com/seawander/fapiao-ofd2pdf) - 发票 OFD 转 PDF 工具。
+- [invoice_cn_ce](https://github.com/giwu-lab/invoice_cn_ce) - 财务票据解析服务，支持 OFD、XML 全电发票字段与商品明细提取，提供 HTTP API 与 Python 库。
 - [ofd-parser](https://github.com/jyh2012/ofd-parser) - 支持 OFD 解析与预览。
+- [ofd-reader (liumiaozhi)](https://github.com/liumiaozhi/ofd-reader) - Windows OFD 阅读与转换工具，支持多标签、文本选择及 Word 导出；PDF 导出为图片，不含可检索文本。
 - [ofd2img](https://pypi.org/project/ofd2img/) - OFD 转图片工具。
 - [ofd2pdf](https://github.com/jsyzdej/ofd2pdf) - 基于图片渲染的 OFD 转 PDF 工具，输出不含可提取文本。
 - [ofdreader](https://pypi.org/project/ofdreader/) - 支持解析、生成及 PDF、TXT 导出，适用于文本提取。
@@ -71,9 +75,11 @@ OFD 是中国的电子文件版式标准（[GB/T 33190-2016](https://openstd.sam
 - [ce-conversion-engine](https://github.com/ThePandaQ/ce-conversion-engine) - 文档转换引擎，支持 OFD、PDF 转换、文本提取与生成，采用 AGPL-3.0 许可证。
 - [ofd-to-pdf (campfire)](https://github.com/campfire-code/ofd-to-pdf) - Python 发票 OFD 转 PDF 工具。
 - [win-doc-converter](https://github.com/yefd/win-doc-converter) - 基于数科、WPS DLL 封装的 Windows OFD 转 PDF 工具。
+- [xiaohuangOFD](https://github.com/MrY551/xiaohuangOFD) - Python OFD 阅读与编辑工具，提供桌面、网页与命令行界面，支持打印及 PDF、SVG、图片导出，采用要求保留作者署名的自定义许可证。
 
 ## Java
 
+- [adouOFD](https://github.com/Zzuser/adouOFD) - 基于 Java ofdrw 与 Electron 的 Windows 阅读工具，支持 OFD 与 PDF 互转、检索、打印、合并与拆分。
 - [easyofd-java](https://github.com/11627685/easyofd-java) - 支持 OFD 生成与签章。
 - [fuyue-convert](https://github.com/wmforever/fuyue-convert) - 文档转换工具箱，支持图片、PDF、TXT 导出与签章。
 - [JIMU-ConvertPreview](https://github.com/zhangzhen1979/JIMU-ConvertPreview) - 积木报表预览插件，支持 OFD 生成与 PDF 转 OFD。
@@ -105,6 +111,7 @@ OFD 是中国的电子文件版式标准（[GB/T 33190-2016](https://openstd.sam
 ## .NET
 
 - [BootstrapBlazor.OfdReader](https://github.com/BootstrapBlazor/BootstrapBlazor.OfdReader) - 可嵌入 Blazor 项目的 OFD 预览控件。
+- [NetOfd](https://github.com/sdhzth/ofdrwnet) - ofdrw 的跨平台 .NET 移植，支持 OFD 读写、渲染、文本提取、签章、加密与 OFD-A 归档；自有代码采用 MIT，移植代码采用 Apache-2.0。
 - [OFDConverter](https://github.com/wukonggo/OFDConverter) - PDF 转 OFD 工具。
 - [Ofd2Pdf](https://github.com/taurusxin/Ofd2Pdf) - OFD 转 PDF 工具。
 - [ofd2pdf](https://github.com/lanbo0829/ofd2pdf) - OFD 转 PDF 工具。
@@ -117,12 +124,14 @@ OFD 是中国的电子文件版式标准（[GB/T 33190-2016](https://openstd.sam
 ## JavaScript
 
 - [bestofdview](https://github.com/besthqs/bestofdview) - OFD 查看器，支持签章。
+- [caoye-ofd](https://github.com/AndyChao1024/caoye-ofd) - 浏览器端 OFD 预览组件，支持打印、签章外观显示及将档号章作为注释图片写入 OFD。
 - [imageConversion](https://github.com/Gary-zy/imageConversion) - OFD、图片与 PDF 转换工具，部分支持验签。
 - [jit-viewer-sdk](https://github.com/Drexr9558/jit-viewer-sdk) - 商业级 OFD 查看 SDK。
 - [jsOFD](https://github.com/Hufe921/jsOFD) - 基于 PDF.js 的浏览器端 PDF 转 OFD 工具；不转换注解、渐变、图案、Type3 字体与裁剪，Node.js 22 以下需补充 `process.getBuiltinModule`。
 - [local-doc-viewer](https://github.com/LocalDoc-Viewer/local-doc-viewer) - 基于 Tauri 的桌面文档阅读器，支持 OFD，采用 AGPL-3.0 许可证。
 - [ofd-lzy](https://github.com/Yusuf-dz/ofd-lzy) - 浏览器 OFD 查看器，支持验签、发票提取与批注，采用 BUSL-1.1 许可证。
 - [liteofd](https://github.com/SignitDoc/liteofd) - 支持 OFD 预览、验签与 HTML 输出。
+- [ofd-core](https://github.com/LaoJia803/ofd-core) - 基于 SVG 的浏览器 OFD 阅读引擎，支持 PDF、SVG 导出、SM2 验签与全文检索，部分支持 PDF 转 OFD。
 - [ofd-online](https://github.com/betgo/ofd-online) - 在线 OFD 预览工具，支持 SVG 导出。
 - [ofd-reader](https://github.com/Maple-pro/ofd-reader) - TypeScript 浏览器 OFD 阅读器，支持 Canvas 预览与图片导出。
 - [ofd-to-pdf](https://www.npmjs.com/package/@miconvert/ofd-to-pdf) - 浏览器与 Node.js 端 OFD 转 PDF 工具，支持发票。
@@ -143,6 +152,7 @@ OFD 是中国的电子文件版式标准（[GB/T 33190-2016](https://openstd.sam
 - [OFDView](https://github.com/guinanlin/OFDView) - 支持 OFD 预览与 HTML 输出。
 - [piaopinpin](https://github.com/qq87636108/piaopinpin) - 发票 OFD 解析与预览工具。
 - [webofd](https://github.com/zsc347/webofd) - 在线 OFD 预览工具。
+- [ycsx-ofd.js](https://github.com/ycsx/ofd.js) - 浏览器 OFD 解析与渲染库，支持 DOM 页面输出、缩放与 JBIG2 图像。
 
 ## Pascal
 
