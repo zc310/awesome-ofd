@@ -15,6 +15,7 @@ OFD 是中国的电子文件版式标准（[GB/T 33190-2016](https://openstd.sam
 - [.NET](#net)
 - [JavaScript](#javascript)
 - [Pascal](#pascal)
+- [Dart](#dart)
 
 ## 规范与文档
 
@@ -146,6 +147,10 @@ OFD 是中国的电子文件版式标准（[GB/T 33190-2016](https://openstd.sam
 ## Pascal
 
 - [tinyofd](https://github.com/miemiekurisu/tinyofd) - 轻量 OFD 查看器，支持文本提取，采用 PolyForm-NC 非商业许可证。
+
+## Dart
+
+- [odf-flutter](https://github.com/KongValley/odf-flutter) - 纯 Dart / Flutter 实现的 Windows OFD 阅读器，支持矢量渲染、全文检索与签章信息展示，未明确开源许可证。
 
 ## Contributing
 
