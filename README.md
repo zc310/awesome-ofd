@@ -20,6 +20,9 @@ OFD 是中国的电子文件版式标准（[GB/T 33190-2016](https://openstd.sam
 
 - [GB/T 33190-2016 电子文件存储与交换格式 版式文档](https://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=33D6DA6D2B5EDB896F4A2B75D22C4970) - OFD 国家标准正文。
 - [ofd-benchmark](https://github.com/zc310/ofd-benchmark) - 各语言 OFD 库的能力对比与基准测试。
+- [OFD → PDF 对比测试](https://github.com/zc310/ofd-benchmark/blob/main/docs/ofd-to-pdf.md) - 转换耗时、CPU、内存、输出大小、视觉还原度与文本提取对比。
+- [OFD → PNG 对比测试](https://github.com/zc310/ofd-benchmark/blob/main/docs/ofd-to-png.md) - 原生 200 DPI 图片导出的性能与视觉还原度对比。
+- [PDF → OFD 对比测试](https://github.com/zc310/ofd-benchmark/blob/main/docs/pdf-to-ofd.md) - 转换性能、输出大小、回环还原度与文本保留对比。
 
 ## Go
 
@@ -40,18 +43,20 @@ OFD 是中国的电子文件版式标准（[GB/T 33190-2016](https://openstd.sam
 - [jian-yue](https://github.com/lapin2024/jian-yue) - 支持预览、可视化编辑与文本提取，部分支持 PDF 转 OFD、签章与文档修改。
 - [linuxdeepin-rofd](https://github.com/linuxdeepin/rofd) - 支持 OFD 解析、渲染与图片导出，采用 LGPL-2.1 许可证。
 - [ofdbox-rust](https://github.com/ofdbox/ofdbox) - OFD 工具箱，支持 OFD 与 PDF、PNG 转换及 GM/T 0099 签章验签。
+- [ofdbox-folio](https://github.com/ofdbox/ofdbox-folio) - 多格式文档引擎，支持 OFD 解析、生成及 PDF、PNG 导出；无内嵌字体时需提供字体。
 - [ofd-rs](https://github.com/YeaLooooo/ofd-rs) - 将图片生成为 OFD 文档的工具。
 - [ofd-utility](https://github.com/ofd-utility/ofd-utility) - 支持 OFD 解析、图片导出与验签。
 - [ofd-viewer](https://github.com/shaoyi1998/ofd-viewer) - OFD 查看器，支持 PDF、TXT 导出。
 - [ofdmanager](https://github.com/feuvan/ofdmanager) - 支持 OFD 渲染与图片导出。
 - [ofdsdk](https://github.com/KaiserY/ofdsdk) - 基础 OFD 解析 SDK。
+- [ofdrw-rs](https://github.com/lihongjie0209/ofdrw-rs) - Rust OFD 文档库，支持 PDF、PNG、SVG 导出与文本提取，提供 Go、Python、Node.js 绑定。
 - [rofd](https://github.com/office-rs/rofd) - 支持 OFD 渲染与文档修改，部分支持图片导出。
 - [rs_ofd](https://github.com/geniusnut/rs_ofd) - 支持 OFD 解析与图片导出。
-- [SteleOFD](https://github.com/emfox/SteleOFD) - OFD 解析、验签与修改引擎，处于早期开发阶段。
+- [sOFD](https://github.com/emfox/sOFD) - 原名 SteleOFD，支持 OFD 阅读、渲染、PDF、PNG、SVG 导出及签章验签；基准所测版本的 PDF 输出不含可提取文本。
 
 ## Python
 
-- [easyofd](https://pypi.org/project/easyofd/) - 发票 OFD 渲染与预览库，支持 PDF 转 OFD；PDF 导出基于图片渲染，部分文件存在兼容性问题。
+- [easyofd](https://pypi.org/project/easyofd/) - 发票 OFD 渲染与预览库，支持 PDF 与 OFD 互转；基准所测版本可导出含文本的 PDF，部分文件存在兼容性问题。
 - [fapiao-ofd2pdf](https://github.com/seawander/fapiao-ofd2pdf) - 发票 OFD 转 PDF 工具。
 - [ofd-parser](https://github.com/jyh2012/ofd-parser) - 支持 OFD 解析与预览。
 - [ofd2img](https://pypi.org/project/ofd2img/) - OFD 转图片工具。
@@ -80,7 +85,7 @@ OFD 是中国的电子文件版式标准（[GB/T 33190-2016](https://openstd.sam
 - [DocPaw-OFDH](https://github.com/bushizhuan/DocPaw-OFDH) - 医疗 OFD-H 生成与校验工具，支持 PDF 转 OFD、SM2 签章封装与元数据写入。
 - [ofdbox](https://gitee.com/bookhhu/ofdbox) - 支持 OFD 解析与图片导出。
 - [ofdbox-viewer](https://github.com/jiayao-zhang/ofdbox-viewer) - 浏览器端 OFD 预览工具。
-- [ofdrw](https://github.com/ofdrw/ofdrw) - 支持 OFD 生成、解析、格式转换、签章与加密；PDF 转 OFD 需引入 `zip4j`，输出不含可提取文本。
+- [ofdrw](https://github.com/ofdrw/ofdrw) - 支持 OFD 生成、解析、格式转换、签章与加密；PDF 转 OFD 需引入 `zip4j`，2.5.2 版测试中文本保留因文件而异。
 
 ## C++
 
@@ -113,7 +118,7 @@ OFD 是中国的电子文件版式标准（[GB/T 33190-2016](https://openstd.sam
 - [bestofdview](https://github.com/besthqs/bestofdview) - OFD 查看器，支持签章。
 - [imageConversion](https://github.com/Gary-zy/imageConversion) - OFD、图片与 PDF 转换工具，部分支持验签。
 - [jit-viewer-sdk](https://github.com/Drexr9558/jit-viewer-sdk) - 商业级 OFD 查看 SDK。
-- [jsOFD](https://github.com/Hufe921/jsOFD) - 基于 PDF.js 的浏览器端 PDF 转 OFD 工具；不转换注解、渐变与图案，Node.js 22 以下需补充 `process.getBuiltinModule`。
+- [jsOFD](https://github.com/Hufe921/jsOFD) - 基于 PDF.js 的浏览器端 PDF 转 OFD 工具；不转换注解、渐变、图案、Type3 字体与裁剪，Node.js 22 以下需补充 `process.getBuiltinModule`。
 - [local-doc-viewer](https://github.com/LocalDoc-Viewer/local-doc-viewer) - 基于 Tauri 的桌面文档阅读器，支持 OFD，采用 AGPL-3.0 许可证。
 - [ofd-lzy](https://github.com/Yusuf-dz/ofd-lzy) - 浏览器 OFD 查看器，支持验签、发票提取与批注，采用 BUSL-1.1 许可证。
 - [liteofd](https://github.com/SignitDoc/liteofd) - 支持 OFD 预览、验签与 HTML 输出。
@@ -148,6 +153,6 @@ OFD 是中国的电子文件版式标准（[GB/T 33190-2016](https://openstd.sam
 
 ## Footnotes
 
-- 功能描述与兼容性说明参考各项目文档及 [ofd-benchmark](https://github.com/zc310/ofd-benchmark) 的测试结果（2026-10 快照），可能随版本变化，请以项目最新文档为准。
+- 功能描述与兼容性说明参考各项目文档及 [ofd-benchmark 测试结果（2026-11-27 快照）](https://github.com/zc310/ofd-benchmark/blob/ede6f70dbad09439f5f813c839a9c1354c1369d3/docs/benchmark-results.yaml)；适用版本见快照中的 `benchmark_versions` 及对应测试报告。单次测试结果不代表所有文档的兼容性，请以项目最新文档为准。
 - 部分项目未明确开源许可证，或采用限制商业使用的许可证，使用前请核对其授权条款。
 - 清单内容采用 [CC0-1.0](https://creativecommons.org/publicdomain/zero/1.0/)，代码仓库许可证见 [LICENSE](LICENSE)。
