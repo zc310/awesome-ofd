@@ -16,6 +16,7 @@ OFD 是中国的电子文件版式标准（[GB/T 33190-2016](https://openstd.sam
 - [JavaScript](#javascript)
 - [Pascal](#pascal)
 - [Dart](#dart)
+- [非开源库与工具](#非开源库与工具)
 
 ## 规范与文档
 
@@ -37,7 +38,6 @@ OFD 是中国的电子文件版式标准（[GB/T 33190-2016](https://openstd.sam
 
 ## Rust
 
-- [OFD Reader](http://123.57.45.115/) - 基于 GB/T 33190 标准的 OFD 版式文档阅读器。
 - [easyofd-rust](https://github.com/easy-4-rust/easyofd-rust) - 支持生成、签章及 PDF、Markdown 导出；PDF 转 OFD 存在空页、字体与版面兼容性限制。
 - [easy_print](https://github.com/qzue/easy_print) - 发票打印工具，支持 OFD 转 PDF、矢量渲染与印章烘焙。
 - [fapiao-print](https://github.com/erma0/fapiao-print) - 发票 OFD 预览与打印工具，支持 PDF、SVG 导出。
@@ -161,6 +161,15 @@ OFD 是中国的电子文件版式标准（[GB/T 33190-2016](https://openstd.sam
 ## Dart
 
 - [odf-flutter](https://github.com/KongValley/odf-flutter) - 纯 Dart / Flutter 实现的 Windows OFD 阅读器，支持矢量渲染、全文检索与签章信息展示，未明确开源许可证。
+
+## 非开源库与工具
+
+本分类收录未开放源码的 OFD 软件与服务；免费使用不等于开源，具体授权与收费以产品说明为准。
+
+- [数科 OFD 阅读器](https://suwell.cn/product) - 支持 OFD、PDF 阅读、签名印章验证、批注与电子发票管理。
+- [福昕 OFD 版式办公套件](https://www.fuxinsoft.cn/products) - OFD、PDF 版式文档处理软件，支持文档阅读、编辑、批注与电子签章。
+- [OFD Reader（5AIBC）](https://www.5aibc.com/) - OFD 阅读器，提供免费下载；未找到明确的开源许可证。
+- [友虹 OFD 在线阅读器](https://fp.scofd.com/) - 免费在线 OFD 阅读工具，支持浏览器及微信等环境；未找到明确的开源许可证。
 
 ## Contributing
 
