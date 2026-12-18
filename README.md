@@ -24,6 +24,7 @@ OFD 是中国的电子文件版式标准（[GB/T 33190-2016](https://openstd.sam
 - [ofd-benchmark](https://github.com/zc310/ofd-benchmark) - 各语言 OFD 库的能力对比与基准测试。
 - [OFD → PDF 对比测试](https://github.com/zc310/ofd-benchmark/blob/main/docs/ofd-to-pdf.md) - 转换耗时、CPU、内存、输出大小、视觉还原度与文本提取对比。
 - [OFD → PNG 对比测试](https://github.com/zc310/ofd-benchmark/blob/main/docs/ofd-to-png.md) - 原生 200 DPI 图片导出的性能与视觉还原度对比。
+- [OFD → SVG 对比测试](https://github.com/zc310/ofd-benchmark/blob/main/docs/ofd-to-svg.md) - 原生逐页 SVG 导出的性能与还原度对比，按 200 DPI 栅格化后评估画质。
 - [PDF → OFD 对比测试](https://github.com/zc310/ofd-benchmark/blob/main/docs/pdf-to-ofd.md) - 转换性能、输出大小、回环还原度与文本保留对比。
 
 ## Go
@@ -33,6 +34,7 @@ OFD 是中国的电子文件版式标准（[GB/T 33190-2016](https://openstd.sam
 - [go-ofdgo](https://github.com/xiaoqidun/ofdgo) - 支持预览、格式转换、签章与文档修改，附带可视化编辑器。
 - [leijacob-ofd](https://gitee.com/leijacob/ofd) - 支持解析、PDF 转 OFD、生成、签章与修改。
 - [ofd-go](https://github.com/itlabers/ofd-go) - 轻量 OFD 解析与签章库。
+- [owl](https://github.com/3th1nk/owl) - 纯 Go 多格式文档解析库，支持 OFD 文本、图片与表格提取及 Markdown、HTML、JSON、PDF 导出；不提供 OFD 原生页面渲染。
 - [pdf-to-ofd](https://github.com/huanxiang666/pdf-to-ofd) - 图片型 PDF 转 OFD 工具，部分 PDF 文件可能转换失败。
 - [signer-tools](https://gitee.com/leijacob/signer-tools) - OFD 签名与盖章工具集。
 
@@ -52,14 +54,15 @@ OFD 是中国的电子文件版式标准（[GB/T 33190-2016](https://openstd.sam
 - [ofdmanager](https://github.com/feuvan/ofdmanager) - 支持 OFD 渲染与图片导出。
 - [ofdsdk](https://github.com/KaiserY/ofdsdk) - 基础 OFD 解析 SDK。
 - [ofdrw-rs](https://github.com/lihongjie0209/ofdrw-rs) - Rust OFD 文档库，支持 PDF、PNG、SVG 导出与文本提取，提供 Go、Python、Node.js 绑定。
+- [oread](https://github.com/yaoyue123/oread) - 基于 Rust、WinUI 3 与 PDFium 的 Windows OFD、CAJ、PDF 阅读器，支持转换、检索与打印；OFD 经 PDF 中转后可高亮、删页与旋转，保存为 PDF 副本。
 - [rofd](https://github.com/office-rs/rofd) - 支持 OFD 渲染与文档修改，部分支持图片导出。
 - [rs_ofd](https://github.com/geniusnut/rs_ofd) - 支持 OFD 解析与图片导出。
-- [sOFD](https://github.com/emfox/sOFD) - 原名 SteleOFD，支持 OFD 阅读、渲染、PDF、PNG、SVG 导出及签章验签；基准所测版本的 PDF 输出不含可提取文本。
-- [vofdreader](https://github.com/btstream/vofdreader) - 基于 Rust 与 GPUI 的 OFD 阅读器，支持全文检索、文本选择与图片导出；显示签章外观但不验签，采用 GPL-3.0-or-later 许可证。
+- [sOFD](https://github.com/emfox/sOFD) - 原名 SteleOFD，支持 OFD 阅读、渲染、PDF、PNG、SVG 导出及签章验签；[2026-11-27 测试版本](https://github.com/zc310/ofd-benchmark/blob/ede6f70dbad09439f5f813c839a9c1354c1369d3/docs/ofd-to-pdf.md)的 PDF 输出不含可提取文本。
+- [vofdreader](https://github.com/btstream/vofdreader) - 基于 Rust 与 GPUI 的 OFD 阅读器，支持全文检索、文本选择、打印及 PDF、SVG、图片导出；显示签章外观但不验签，采用 GPL-3.0-or-later 许可证。
 
 ## Python
 
-- [easyofd](https://pypi.org/project/easyofd/) - 发票 OFD 渲染与预览库，支持 PDF 与 OFD 互转；基准所测版本可导出含文本的 PDF，部分文件存在兼容性问题。
+- [easyofd](https://pypi.org/project/easyofd/) - 发票 OFD 渲染与预览库，支持 PDF 与 OFD 互转；[2026-11-27 测试版本](https://github.com/zc310/ofd-benchmark/blob/ede6f70dbad09439f5f813c839a9c1354c1369d3/docs/ofd-to-pdf.md)可导出含文本的 PDF，部分文件存在兼容性问题。
 - [fapiao-ofd2pdf](https://github.com/seawander/fapiao-ofd2pdf) - 发票 OFD 转 PDF 工具。
 - [invoice_cn_ce](https://github.com/giwu-lab/invoice_cn_ce) - 财务票据解析服务，支持 OFD、XML 全电发票字段与商品明细提取，提供 HTTP API 与 Python 库。
 - [ofd-parser](https://github.com/jyh2012/ofd-parser) - 支持 OFD 解析与预览。
@@ -92,7 +95,7 @@ OFD 是中国的电子文件版式标准（[GB/T 33190-2016](https://openstd.sam
 - [DocPaw-OFDH](https://github.com/bushizhuan/DocPaw-OFDH) - 医疗 OFD-H 生成与校验工具，支持 PDF 转 OFD、SM2 签章封装与元数据写入。
 - [ofdbox](https://gitee.com/bookhhu/ofdbox) - 支持 OFD 解析与图片导出。
 - [ofdbox-viewer](https://github.com/jiayao-zhang/ofdbox-viewer) - 浏览器端 OFD 预览工具。
-- [ofdrw](https://github.com/ofdrw/ofdrw) - 支持 OFD 生成、解析、格式转换、签章与加密；PDF 转 OFD 需引入 `zip4j`，2.5.2 版测试中文本保留因文件而异。
+- [ofdrw](https://github.com/ofdrw/ofdrw) - 支持 OFD 生成、解析、格式转换、签章与加密；PDF 转 OFD 需引入 `zip4j`，2.5.4 版测试中文本保留因文件而异。
 
 ## C++
 
@@ -105,13 +108,14 @@ OFD 是中国的电子文件版式标准（[GB/T 33190-2016](https://openstd.sam
 - [OfdiumEx](https://github.com/roy19831015/OfdiumEx) - 支持 OFD 渲染与图片导出。
 - [papers-ofd](https://github.com/YangtseSu/papers-ofd) - GNOME Papers 的 OFD 后端，基于 rofd C ABI，支持打印为 PDF。
 - [XilouReader](https://github.com/Chingliu/XilouReader) - 支持 OFD 预览、发票处理、生成、签章与 PDF 转 OFD。
+- [XinYuReader](https://github.com/xycwr92xiao/OFD-Reader) - 基于 PDFium 的 OFD、PDF 阅读与处理工具，支持打印、验章、页面组织及 OFD 转 PDF，部分支持 PDF 转 OFD。
 - [xilou_core](https://github.com/Chingliu/xilou_core) - ofdReader 系列核心库，支持 OFD 渲染与图片导出。
 - [ZipViewer](https://github.com/CryFeiFei/ZipViewer) - 轻量 OFD 查看器。
 
 ## .NET
 
 - [BootstrapBlazor.OfdReader](https://github.com/BootstrapBlazor/BootstrapBlazor.OfdReader) - 可嵌入 Blazor 项目的 OFD 预览控件。
-- [NetOfd](https://github.com/sdhzth/ofdrwnet) - ofdrw 的跨平台 .NET 移植，支持 OFD 读写、渲染、文本提取、签章、加密与 OFD-A 归档；自有代码采用 MIT，移植代码采用 Apache-2.0。
+- [NetOfd](https://github.com/sdhzth/ofdrwnet) - ofdrw 的跨平台 .NET 移植，支持 OFD 读写、渲染、文本提取、签章、加密与 OFD-A 归档；基准所测版本的 PDF 输出不含可提取文本。自有代码采用 MIT，移植代码采用 Apache-2.0。
 - [OFDConverter](https://github.com/wukonggo/OFDConverter) - PDF 转 OFD 工具。
 - [Ofd2Pdf](https://github.com/taurusxin/Ofd2Pdf) - OFD 转 PDF 工具。
 - [ofd2pdf](https://github.com/lanbo0829/ofd2pdf) - OFD 转 PDF 工具。
@@ -177,6 +181,6 @@ OFD 是中国的电子文件版式标准（[GB/T 33190-2016](https://openstd.sam
 
 ## Footnotes
 
-- 功能描述与兼容性说明参考各项目文档及 [ofd-benchmark 测试结果（2026-11-27 快照）](https://github.com/zc310/ofd-benchmark/blob/ede6f70dbad09439f5f813c839a9c1354c1369d3/docs/benchmark-results.yaml)；适用版本见快照中的 `benchmark_versions` 及对应测试报告。单次测试结果不代表所有文档的兼容性，请以项目最新文档为准。
+- 功能描述与兼容性说明参考各项目文档及 [ofd-benchmark 测试结果（2026-12-17 快照）](https://github.com/zc310/ofd-benchmark/blob/27e37ca2032fca2ce8701ad830aee2b649d40b48/docs/benchmark-results.yaml)；适用版本见快照中的 `benchmark_versions` 及同一提交的测试报告，历史测试另附日期与来源。单次测试结果不代表所有文档的兼容性，请以项目最新文档为准。
 - 部分项目未明确开源许可证，或采用限制商业使用的许可证，使用前请核对其授权条款。
 - 清单内容采用 [CC0-1.0](https://creativecommons.org/publicdomain/zero/1.0/)，代码仓库许可证见 [LICENSE](LICENSE)。
