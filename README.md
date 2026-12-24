@@ -40,7 +40,7 @@ OFD 是中国的电子文件版式标准（[GB/T 33190-2016](https://openstd.sam
 
 ## Rust
 
-- [easyofd-rust](https://github.com/easy-4-rust/easyofd-rust) - 支持生成、签章及 PDF、Markdown 导出；PDF 转 OFD 存在空页、字体与版面兼容性限制。
+- [easyofd-rust](https://github.com/easy-4-rust/easyofd-rust) - 支持生成、签章及 PDF、Markdown 导出；PDF 转 OFD 存在空页、字体与版面兼容性限制，图片导出为经 PDF 中转的 144 DPI 接口。
 - [easy_print](https://github.com/qzue/easy_print) - 发票打印工具，支持 OFD 转 PDF、矢量渲染与印章烘焙。
 - [fapiao-print](https://github.com/erma0/fapiao-print) - 发票 OFD 预览与打印工具，支持 PDF、SVG 导出。
 - [ibis-office](https://github.com/ibisjp/ibis-office) - Rust 办公套件，包含 OFD 解析模块，采用 AGPL-3.0 或商业许可证。
@@ -143,6 +143,7 @@ OFD 是中国的电子文件版式标准（[GB/T 33190-2016](https://openstd.sam
 - [ofd.js-js-nuxt](https://github.com/astonmario/ofd.js-js-nuxt) - 基于 Nuxt 的 ofd.js 服务端渲染版本，部分支持验签。
 - [ofd.js (LaanChae)](https://github.com/LaanChae/ofd.js) - 采用 PDF.js 界面的 OFD 阅读器，支持 GM/T 0099 加解密、PDF 与 OFD 互转及签章验签。
 - [OFDee](https://github.com/gityongzhong/OFDee) - 基于 Tauri 与自研内核的桌面 OFD 阅读器，支持 PNG 与图片型 PDF 导出。
+- [quirekit](https://github.com/quirekit/quirekit) - 浏览器端文档编辑生态，提供 OFD 读写、生成、验签与编辑；PDF/OFD 转换、Word 导出、归档及 OFD 编辑器等组件按商业许可提供。
 - [ofd_editor_frontend](https://github.com/LamplightShadow/ofd_editor_frontend) - 带可视化编辑器的 OFD 前端项目，支持文档生成与修改。
 - [ofdjs](https://github.com/isee15/ofdjs) - 基于 Canvas 的浏览器 OFD 预览库，不直接生成 HTML DOM 或 SVG。
 - [ofdjs-viewer](https://github.com/Atw-Lee/ofdjs-viewer) - 基于 ofdjs 的 OFD 查看器，支持文本提取。
@@ -181,6 +182,6 @@ OFD 是中国的电子文件版式标准（[GB/T 33190-2016](https://openstd.sam
 
 ## Footnotes
 
-- 功能描述与兼容性说明参考各项目文档及 [ofd-benchmark 测试结果（2026-12-17 快照）](https://github.com/zc310/ofd-benchmark/blob/27e37ca2032fca2ce8701ad830aee2b649d40b48/docs/benchmark-results.yaml)；适用版本见快照中的 `benchmark_versions` 及同一提交的测试报告，历史测试另附日期与来源。单次测试结果不代表所有文档的兼容性，请以项目最新文档为准。
+- 功能描述与兼容性说明参考各项目文档及 [ofd-benchmark 测试结果（2026-12-23 快照）](https://github.com/zc310/ofd-benchmark/blob/759a713fef556f605be8c35aa8f4d1def0b03818/docs/benchmark-results.yaml)；适用版本见快照中的 `benchmark_versions` 及同一提交的测试报告，历史测试另附日期与来源。单次测试结果不代表所有文档的兼容性，请以项目最新文档为准。
 - 部分项目未明确开源许可证，或采用限制商业使用的许可证，使用前请核对其授权条款。
 - 清单内容采用 [CC0-1.0](https://creativecommons.org/publicdomain/zero/1.0/)，代码仓库许可证见 [LICENSE](LICENSE)。
